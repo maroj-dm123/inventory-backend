@@ -1,0 +1,51 @@
+id,name,category,price,initial_stock
+1,iPhone Pro,Phones,507.46,183
+2,iPhone Air,Phones,84.62,107
+3,iPhone Ultra,Phones,957.19,162
+4,iPhone Plus,Phones,1395.73,64
+5,iPhone Mini,Phones,252.0,140
+6,Samsung Galaxy Pro,Phones,904.22,80
+7,Samsung Galaxy Air,Phones,1450.14,191
+8,Samsung Galaxy Ultra,Phones,1396.8,59
+9,Samsung Galaxy Plus,Phones,1128.92,69
+10,Samsung Galaxy Mini,Phones,921.87,63
+11,Google Pixel Pro,Phones,1164.12,170
+12,Google Pixel Air,Phones,629.92,92
+13,Google Pixel Ultra,Phones,526.1,147
+14,Google Pixel Plus,Phones,319.39,196
+15,Google Pixel Mini,Phones,953.88,120
+16,OnePlus Pro,Phones,670.94,116
+17,OnePlus Air,Phones,62.75,102
+18,OnePlus Ultra,Phones,111.71,122
+19,OnePlus Plus,Phones,162.24,164
+20,OnePlus Mini,Phones,1111.71,168
+21,Xiaomi Pro,Phones,326.56,86
+22,Xiaomi Air,Phones,364.2,179
+23,Xiaomi Ultra,Phones,702.68,77
+24,Xiaomi Plus,Phones,1361.63,91
+25,Xiaomi Mini,Phones,807.38,200
+26,MacBook Pro,Laptops,1332.81,174
+27,MacBook Air,Laptops,820.07,197
+28,MacBook Ultra,Laptops,789.42,81
+29,MacBook Plus,Laptops,1102.75,127
+30,MacBook Mini,Laptops,731.52,163
+31,Dell XPS Pro,Laptops,967.33,93
+32,Dell XPS Air,Laptops,1418.53,89
+33,Dell XPS Ultra,Laptops,972.46,116
+34,Dell XPS Plus,Laptops,1023.06,102
+35,Dell XPS Mini,Laptops,856.1,123
+36,HP Spectre Pro,Laptops,44.2,157
+37,HP Spectre Air,Laptops,228.85,139
+38,HP Spectre Ultra,Laptops,273.97,164
+39,HP Spectre Plus,Laptops,194.02,189
+40,HP Spectre Mini,Laptops,1121.11,74
+41,Lenovo ThinkPad Pro,Laptops,860.87,141
+42,Lenovo ThinkPad Air,Laptops,193.11,107
+43,Lenovo ThinkPad Ultra,Laptops,701.11,67
+44,Lenovo ThinkPad Plus,Laptops,637.57,157
+45,Lenovo ThinkPad Mini,Laptops,1460.41,131
+46,ASUS Zenbook Pro,Laptops,251.92,131
+47,ASUS Zenbook Air,Laptops,735.47,70
+48,ASUS Zenbook Ultra,Laptops,1074.62,179
+49,ASUS Zenbook Plus,Laptops,223.97,124
+50,ASUS Zenbook Mini,Laptops,156.12,159
